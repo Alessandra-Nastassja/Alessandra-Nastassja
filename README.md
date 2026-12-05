@@ -2,7 +2,7 @@
 
 <img width="100%" loading="lazy" src="https://github.com/SamirPaulb/SamirPaulb/blob/main/assets/rainbow-superthin.webp" />
 
-I have been a dedicated Front-end Developer for over six years. I am falling in love with creating beautiful and practical interfaces.  🥰
+I have been a dedicated Front-end Developer for over seven years. I am falling in love with creating beautiful and practical interfaces.  🥰
 
 I graduated in Internet Systems from FATEC Carapicuíba. 🎓
 
